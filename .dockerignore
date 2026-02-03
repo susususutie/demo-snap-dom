@@ -1,0 +1,45 @@
+# 依赖目录
+node_modules
+.pnpm-store
+
+# 构建输出
+dist
+
+# 开发环境文件
+.env
+.env.local
+.env.*.local
+
+# 编辑器配置
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# 日志文件
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Git 相关
+.git
+.gitignore
+
+# Docker 相关
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# 测试文件
+coverage
+.nyc_output
+
+# 缓存
+.cache
+*.tsbuildinfo

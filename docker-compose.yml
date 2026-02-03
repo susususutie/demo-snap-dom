@@ -1,0 +1,12 @@
+services:
+  demo-snap-dom:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: demo-snap-dom
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    # 如需使用环境变量，可取消下方注释
+    # environment:
+    #   - NODE_ENV=production
