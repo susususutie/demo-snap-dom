@@ -39,6 +39,34 @@ pnpm preview
 pnpm lint
 ```
 
+## GitHub Pages 部署（推荐）
+
+本项目已配置 GitHub Actions 自动部署到 GitHub Pages。
+
+### 配置步骤
+
+1. **Fork 或创建仓库**
+   - 将代码推送到 GitHub 仓库
+
+2. **启用 GitHub Pages**
+   - 进入仓库 **Settings** → **Pages**
+   - **Source** 选择 **GitHub Actions**
+
+3. **自动部署**
+   - 每次推送到 `main` 分支会自动触发部署
+   - 部署完成后可通过 `https://<username>.github.io/demo-snap-dom/` 访问
+
+### 手动触发部署
+
+在 GitHub 仓库页面：
+- 进入 **Actions** 标签
+- 选择 **Deploy to GitHub Pages** 工作流
+- 点击 **Run workflow**
+
+### PR 构建检查
+
+所有 Pull Request 都会自动运行构建检查，确保代码质量。
+
 ## Docker 部署
 
 ### 方式一：使用 Docker Compose（推荐）
