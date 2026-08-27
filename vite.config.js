@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react-swc'
 
 // https://vite.dev/config/
-export default defineConfig(({ mode }) => {
+export default defineConfig(() => {
   // GitHub Pages 需要子路径，Docker/本地使用根路径
   const isGitHubPages = process.env.GITHUB_PAGES === 'true'
 

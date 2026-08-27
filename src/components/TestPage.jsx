@@ -329,7 +329,7 @@ function TestPage() {
           <span className="gradient-text">SnapDOM</span> vs <span className="gradient-text-2">modern-screenshot</span>
         </Title>
         <Paragraph className="subtitle">
-          Ant Design v5 全面测试 - 浅色模式主题色 #49b9ad
+          DOM 截图功能特性对比测试 - 覆盖 Shadow DOM、伪元素、CSS 阴影、SVG、Web Components 等场景
         </Paragraph>
         <Space size="large">
           <Badge count="20+" style={{ backgroundColor: '#49b9ad' }}>
